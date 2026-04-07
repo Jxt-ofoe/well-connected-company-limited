@@ -2,8 +2,8 @@
 
 document.addEventListener('DOMContentLoaded', () => {
     // 1. Countdown Timer
-    const launchDate = new Date();
-    launchDate.setDate(launchDate.getDate() + 30); // Set launch to 30 days from now
+    // Set a fixed launch date: April 30, 2026, 12:00:00
+    const launchDate = new Date('2026-04-30T12:00:00');
 
     function updateCountdown() {
         const now = new Date().getTime();
