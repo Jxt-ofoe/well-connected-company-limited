@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Well Connected Company Limited | Coming Soon</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    
+    <header>
+        <div class="logo">Well Connected</div>
+        <div class="contact-info">
+            <div class="contact-item">Call Us: <span>0551434224</span></div>
+            <div class="contact-item"><span>0244612516</span></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Coming Soon</h1>
+            <p>We are crafting a premium shopping experience for you. Well Connected Company Limited is bringing the finest products right to your doorstep. Stay tuned!</p>
+            
+            <div class="countdown">
+                <div class="timer-box">
+                    <span id="days">00</span>
+                    <label>Days</label>
+                </div>
+                <div class="timer-box">
+                    <span id="hours">00</span>
+                    <label>Hours</label>
+                </div>
+                <div class="timer-box">
+                    <span id="minutes">00</span>
+                    <label>Minutes</label>
+                </div>
+                <div class="timer-box">
+                    <span id="seconds">00</span>
+                    <label>Seconds</label>
+                </div>
+            </div>
+        </section>
+
+        <section class="products">
+            <h2 class="section-title">Product <span>Preview</span></h2>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <img src="/rice.jpg" alt="Premium Rice" class="product-image" referrerPolicy="no-referrer">
+                    <div class="product-info">
+                        <h3>Premium Rice</h3>
+                        <p>Premium Quality Rice</p>
+                        <button class="btn">View Details</button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <img src="/oil.jpg" alt="Quality Oil" class="product-image" referrerPolicy="no-referrer">
+                    <div class="product-info">
+                        <h3>Quality Oil</h3>
+                        <p>High-Grade Cooking Oil</p>
+                        <button class="btn">View Details</button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <img src="/sugar.jpg" alt="Quality Sugar" class="product-image" referrerPolicy="no-referrer">
+                    <div class="product-info">
+                        <h3>Quality Sugar</h3>
+                        <p>Organic Sweetener</p>
+                        <button class="btn">View Details</button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <img src="/eggs.jpg" alt="Organic Eggs" class="product-image" referrerPolicy="no-referrer">
+                    <div class="product-info">
+                        <h3>Organic Eggs</h3>
+                        <p>Free-Range & Nutritious</p>
+                        <button class="btn">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <h2>Get Notified</h2>
+            <p>Be the first to know when we launch and get exclusive early-bird offers.</p>
+            <form id="newsletter-form" class="newsletter-form">
+                <input type="email" id="email-input" placeholder="Enter your email address" required>
+                <button type="submit" class="btn">Notify Me</button>
+            </form>
+            <p id="success-msg">Thank you! We'll keep you updated.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 <span>Well Connected Company Limited</span>. All rights reserved.</p>
+    </footer>
+
+    <!-- Custom Modal -->
+    <div id="custom-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-icon">🥳🎊</div>
+                <h2>Coming Soon</h2>
+                <p>Our store will be available soon!</p>
+                <button class="btn close-btn">Got it</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
